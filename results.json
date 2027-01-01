@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31 17:18:32",
-  "elapsedSec": 2557,
-  "totalScreened": 79,
+  "generatedAt": "2027-01-01 17:35:58",
+  "elapsedSec": 2719,
+  "totalScreened": 75,
   "totalCandidates": 14,
   "totalPassed": 0,
   "params": {
@@ -27,7 +27,7 @@
       "industry": "半導體業",
       "curPrice": 464.5,
       "avgVolume": 142.2,
-      "instNet": -137.5,
+      "instNet": -125.9,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -62,7 +62,7 @@
       "industry": "電腦及週邊設備業",
       "curPrice": 204.5,
       "avgVolume": 216.9,
-      "instNet": -109.5,
+      "instNet": -116.4,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -97,7 +97,7 @@
       "industry": "電腦及週邊設備業",
       "curPrice": 352.0,
       "avgVolume": 374.2,
-      "instNet": 265.2,
+      "instNet": 243.2,
       "chipScore": 3,
       "chipOk": true,
       "chipReasons": [
@@ -132,7 +132,7 @@
       "industry": "其他電子業",
       "curPrice": 173.5,
       "avgVolume": 148.0,
-      "instNet": 131.7,
+      "instNet": 87.4,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -167,7 +167,7 @@
       "industry": "光電業",
       "curPrice": 152.5,
       "avgVolume": 95.0,
-      "instNet": 25.0,
+      "instNet": 30.2,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -197,12 +197,47 @@
       "status": "candidate"
     },
     {
+      "sid": "7788",
+      "sname": "松川精密",
+      "industry": "電子零組件業",
+      "curPrice": 183.0,
+      "avgVolume": 517.3,
+      "instNet": 76.2,
+      "chipScore": 2,
+      "chipOk": true,
+      "chipReasons": [
+        "法人淨買超 ✓",
+        "量能型態不符 ✗",
+        "橫盤收斂 ✓"
+      ],
+      "cheapScore": 3,
+      "cheapOk": true,
+      "cheapReasons": [
+        "距高點 50% ✓",
+        "距低點 +16% ✓",
+        "PER 18.8 ✓"
+      ],
+      "high6m": 365.5,
+      "low3m": 158.0,
+      "dropPct": 49.9,
+      "risePct": 15.8,
+      "per": 18.79,
+      "top10Pct": null,
+      "holderOk": false,
+      "ev": 88.02,
+      "rr": 6.65,
+      "target": 365.5,
+      "stop": 155.55,
+      "evPass": true,
+      "status": "candidate"
+    },
+    {
       "sid": "7772",
       "sname": "耀穎",
       "industry": "半導體業",
       "curPrice": 68.3,
       "avgVolume": 67.5,
-      "instNet": 55.7,
+      "instNet": 40.7,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -237,7 +272,7 @@
       "industry": "綠能環保",
       "curPrice": 60.8,
       "avgVolume": 257.2,
-      "instNet": 21.9,
+      "instNet": 22.9,
       "chipScore": 3,
       "chipOk": true,
       "chipReasons": [
@@ -272,7 +307,7 @@
       "industry": "光電業",
       "curPrice": 43.25,
       "avgVolume": 94.2,
-      "instNet": 59.0,
+      "instNet": 11.0,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -307,7 +342,7 @@
       "industry": "綠能環保",
       "curPrice": 20.0,
       "avgVolume": 642.2,
-      "instNet": 653.8,
+      "instNet": 476.5,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -342,7 +377,7 @@
       "industry": "電機機械",
       "curPrice": 55.0,
       "avgVolume": 367.2,
-      "instNet": 214.1,
+      "instNet": 176.8,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -372,47 +407,12 @@
       "status": "candidate"
     },
     {
-      "sid": "7704",
-      "sname": "明遠精密",
-      "industry": "半導體業",
-      "curPrice": 60.9,
-      "avgVolume": 129.7,
-      "instNet": 23.5,
-      "chipScore": 2,
-      "chipOk": true,
-      "chipReasons": [
-        "法人淨買超 ✓",
-        "量縮回升 ✓",
-        "尚未收斂 ✗"
-      ],
-      "cheapScore": 2,
-      "cheapOk": true,
-      "cheapReasons": [
-        "距高點 37% ✓",
-        "距低點 +22% ✗",
-        "PER 16.1 ✓"
-      ],
-      "high6m": 96.0,
-      "low3m": 49.8,
-      "dropPct": 36.6,
-      "risePct": 22.3,
-      "per": 16.11,
-      "top10Pct": null,
-      "holderOk": false,
-      "ev": 15.2,
-      "rr": 3.84,
-      "target": 96.0,
-      "stop": 51.77,
-      "evPass": true,
-      "status": "candidate"
-    },
-    {
       "sid": "4949",
       "sname": "有成精密",
       "industry": "光電業",
       "curPrice": 60.2,
       "avgVolume": 183.6,
-      "instNet": 267.1,
+      "instNet": 224.3,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -447,7 +447,7 @@
       "industry": "半導體業",
       "curPrice": 39.15,
       "avgVolume": 104.7,
-      "instNet": 261.6,
+      "instNet": 215.6,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -482,7 +482,7 @@
       "industry": "食品工業",
       "curPrice": 13.5,
       "avgVolume": 373.1,
-      "instNet": 697.3,
+      "instNet": 725.3,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -519,7 +519,7 @@
       "industry": "綠能環保",
       "curPrice": 60.8,
       "avgVolume": 257.2,
-      "instNet": 21.9,
+      "instNet": 22.9,
       "chipScore": 3,
       "chipOk": true,
       "chipReasons": [
@@ -554,7 +554,7 @@
       "industry": "電腦及週邊設備業",
       "curPrice": 352.0,
       "avgVolume": 374.2,
-      "instNet": 265.2,
+      "instNet": 243.2,
       "chipScore": 3,
       "chipOk": true,
       "chipReasons": [
@@ -589,7 +589,7 @@
       "industry": "光電業",
       "curPrice": 60.2,
       "avgVolume": 183.6,
-      "instNet": 267.1,
+      "instNet": 224.3,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -624,7 +624,7 @@
       "industry": "電機機械",
       "curPrice": 55.0,
       "avgVolume": 367.2,
-      "instNet": 214.1,
+      "instNet": 176.8,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -654,47 +654,12 @@
       "status": "candidate"
     },
     {
-      "sid": "7704",
-      "sname": "明遠精密",
-      "industry": "半導體業",
-      "curPrice": 60.9,
-      "avgVolume": 129.7,
-      "instNet": 23.5,
-      "chipScore": 2,
-      "chipOk": true,
-      "chipReasons": [
-        "法人淨買超 ✓",
-        "量縮回升 ✓",
-        "尚未收斂 ✗"
-      ],
-      "cheapScore": 2,
-      "cheapOk": true,
-      "cheapReasons": [
-        "距高點 37% ✓",
-        "距低點 +22% ✗",
-        "PER 16.1 ✓"
-      ],
-      "high6m": 96.0,
-      "low3m": 49.8,
-      "dropPct": 36.6,
-      "risePct": 22.3,
-      "per": 16.11,
-      "top10Pct": null,
-      "holderOk": false,
-      "ev": 15.2,
-      "rr": 3.84,
-      "target": 96.0,
-      "stop": 51.77,
-      "evPass": true,
-      "status": "candidate"
-    },
-    {
       "sid": "6994",
       "sname": "富威電力",
       "industry": "綠能環保",
       "curPrice": 20.0,
       "avgVolume": 642.2,
-      "instNet": 653.8,
+      "instNet": 476.5,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -729,7 +694,7 @@
       "industry": "光電業",
       "curPrice": 43.25,
       "avgVolume": 94.2,
-      "instNet": 59.0,
+      "instNet": 11.0,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -764,7 +729,7 @@
       "industry": "半導體業",
       "curPrice": 39.15,
       "avgVolume": 104.7,
-      "instNet": 261.6,
+      "instNet": 215.6,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -799,7 +764,7 @@
       "industry": "食品工業",
       "curPrice": 13.5,
       "avgVolume": 373.1,
-      "instNet": 697.3,
+      "instNet": 725.3,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -829,12 +794,47 @@
       "status": "candidate"
     },
     {
+      "sid": "7788",
+      "sname": "松川精密",
+      "industry": "電子零組件業",
+      "curPrice": 183.0,
+      "avgVolume": 517.3,
+      "instNet": 76.2,
+      "chipScore": 2,
+      "chipOk": true,
+      "chipReasons": [
+        "法人淨買超 ✓",
+        "量能型態不符 ✗",
+        "橫盤收斂 ✓"
+      ],
+      "cheapScore": 3,
+      "cheapOk": true,
+      "cheapReasons": [
+        "距高點 50% ✓",
+        "距低點 +16% ✓",
+        "PER 18.8 ✓"
+      ],
+      "high6m": 365.5,
+      "low3m": 158.0,
+      "dropPct": 49.9,
+      "risePct": 15.8,
+      "per": 18.79,
+      "top10Pct": null,
+      "holderOk": false,
+      "ev": 88.02,
+      "rr": 6.65,
+      "target": 365.5,
+      "stop": 155.55,
+      "evPass": true,
+      "status": "candidate"
+    },
+    {
       "sid": "6831",
       "sname": "邁科",
       "industry": "電腦及週邊設備業",
       "curPrice": 204.5,
       "avgVolume": 216.9,
-      "instNet": -109.5,
+      "instNet": -116.4,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -869,7 +869,7 @@
       "industry": "其他電子業",
       "curPrice": 173.5,
       "avgVolume": 148.0,
-      "instNet": 131.7,
+      "instNet": 87.4,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -904,7 +904,7 @@
       "industry": "半導體業",
       "curPrice": 464.5,
       "avgVolume": 142.2,
-      "instNet": -137.5,
+      "instNet": -125.9,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -939,7 +939,7 @@
       "industry": "光電業",
       "curPrice": 152.5,
       "avgVolume": 95.0,
-      "instNet": 25.0,
+      "instNet": 30.2,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -974,7 +974,7 @@
       "industry": "半導體業",
       "curPrice": 68.3,
       "avgVolume": 67.5,
-      "instNet": 55.7,
+      "instNet": 40.7,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1009,7 +1009,7 @@
       "industry": "文化創意業",
       "curPrice": 30.55,
       "avgVolume": 164.0,
-      "instNet": -35.1,
+      "instNet": -37.1,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1044,7 +1044,7 @@
       "industry": "電子零組件業",
       "curPrice": 133.0,
       "avgVolume": 165.0,
-      "instNet": 165.8,
+      "instNet": 170.0,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1079,7 +1079,7 @@
       "industry": "航運業",
       "curPrice": 17.25,
       "avgVolume": 2719.8,
-      "instNet": -3185.6,
+      "instNet": -3839.3,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1144,47 +1144,12 @@
       "status": "fail"
     },
     {
-      "sid": "7714",
-      "sname": "創泓科技",
-      "industry": "數位雲端",
-      "curPrice": 282.0,
-      "avgVolume": 4184.9,
-      "instNet": 126.5,
-      "chipScore": 2,
-      "chipOk": true,
-      "chipReasons": [
-        "法人淨買超 ✓",
-        "量縮回升 ✓",
-        "尚未收斂 ✗"
-      ],
-      "cheapScore": 0,
-      "cheapOk": false,
-      "cheapReasons": [
-        "距高點僅 0% ✗",
-        "距低點 +142% ✗",
-        "PER 31.5 過高 ✗"
-      ],
-      "high6m": 282.0,
-      "low3m": 116.5,
-      "dropPct": 0.0,
-      "risePct": 142.1,
-      "per": 31.47,
-      "top10Pct": null,
-      "holderOk": false,
-      "ev": -19.04,
-      "rr": 0.0,
-      "target": 282.0,
-      "stop": 239.7,
-      "evPass": false,
-      "status": "fail"
-    },
-    {
       "sid": "7715",
       "sname": "裕山",
       "industry": "綠能環保",
       "curPrice": 22.3,
       "avgVolume": 56.6,
-      "instNet": 67.4,
+      "instNet": 66.2,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1214,12 +1179,47 @@
       "status": "fail"
     },
     {
+      "sid": "7714",
+      "sname": "創泓科技",
+      "industry": "數位雲端",
+      "curPrice": 282.0,
+      "avgVolume": 4184.9,
+      "instNet": 0.7,
+      "chipScore": 2,
+      "chipOk": true,
+      "chipReasons": [
+        "法人淨買超 ✓",
+        "量縮回升 ✓",
+        "尚未收斂 ✗"
+      ],
+      "cheapScore": 0,
+      "cheapOk": false,
+      "cheapReasons": [
+        "距高點僅 0% ✗",
+        "距低點 +142% ✗",
+        "PER 31.5 過高 ✗"
+      ],
+      "high6m": 282.0,
+      "low3m": 116.5,
+      "dropPct": 0.0,
+      "risePct": 142.1,
+      "per": 31.47,
+      "top10Pct": null,
+      "holderOk": false,
+      "ev": -19.04,
+      "rr": 0.0,
+      "target": 282.0,
+      "stop": 239.7,
+      "evPass": false,
+      "status": "fail"
+    },
+    {
       "sid": "7709",
       "sname": "榮田",
       "industry": "電機機械",
       "curPrice": 78.0,
       "avgVolume": 74.7,
-      "instNet": 35.8,
+      "instNet": 25.7,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1254,7 +1254,7 @@
       "industry": "觀光餐旅",
       "curPrice": 18.45,
       "avgVolume": 233.5,
-      "instNet": 87.9,
+      "instNet": 98.9,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1289,7 +1289,7 @@
       "industry": "數位雲端",
       "curPrice": 112.0,
       "avgVolume": 3274.3,
-      "instNet": -175.8,
+      "instNet": -319.4,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1319,47 +1319,12 @@
       "status": "fail"
     },
     {
-      "sid": "7721",
-      "sname": "微程式",
-      "industry": "數位雲端",
-      "curPrice": 58.5,
-      "avgVolume": 122.0,
-      "instNet": 42.3,
-      "chipScore": 2,
-      "chipOk": true,
-      "chipReasons": [
-        "法人淨買超 ✓",
-        "量能型態不符 ✗",
-        "橫盤收斂 ✓"
-      ],
-      "cheapScore": 0,
-      "cheapOk": false,
-      "cheapReasons": [
-        "距高點僅 28% ✗",
-        "距低點 +46% ✗",
-        "PER 51.8 過高 ✗"
-      ],
-      "high6m": 81.1,
-      "low3m": 40.2,
-      "dropPct": 27.9,
-      "risePct": 45.5,
-      "per": 51.77,
-      "top10Pct": null,
-      "holderOk": false,
-      "ev": 8.48,
-      "rr": 2.58,
-      "target": 81.1,
-      "stop": 49.73,
-      "evPass": true,
-      "status": "fail"
-    },
-    {
       "sid": "7799",
       "sname": "禾榮科",
       "industry": "生技醫療業",
       "curPrice": 473.0,
       "avgVolume": 569.4,
-      "instNet": 82.0,
+      "instNet": 124.0,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1394,7 +1359,7 @@
       "industry": "資訊服務業",
       "curPrice": 95.4,
       "avgVolume": 103.1,
-      "instNet": 19.6,
+      "instNet": 20.6,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1429,7 +1394,7 @@
       "industry": "綠能環保",
       "curPrice": 110.0,
       "avgVolume": 146.0,
-      "instNet": 224.2,
+      "instNet": 194.3,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1464,7 +1429,7 @@
       "industry": "數位雲端",
       "curPrice": 97.2,
       "avgVolume": 9675.7,
-      "instNet": 1743.1,
+      "instNet": 2317.0,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1499,7 +1464,7 @@
       "industry": "電子零組件業",
       "curPrice": 427.0,
       "avgVolume": 73.0,
-      "instNet": 49.7,
+      "instNet": 51.0,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1534,7 +1499,7 @@
       "industry": "資訊服務業",
       "curPrice": 43.65,
       "avgVolume": 502.3,
-      "instNet": 74.3,
+      "instNet": 71.3,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1569,7 +1534,7 @@
       "industry": "電器電纜",
       "curPrice": 191.0,
       "avgVolume": 72.7,
-      "instNet": 108.5,
+      "instNet": 116.4,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1604,7 +1569,7 @@
       "industry": "電子通路業",
       "curPrice": 24.1,
       "avgVolume": 62.0,
-      "instNet": 35.1,
+      "instNet": 43.1,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1639,7 +1604,7 @@
       "industry": "其他電子業",
       "curPrice": 33.9,
       "avgVolume": 93.9,
-      "instNet": 144.1,
+      "instNet": 122.1,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1674,7 +1639,7 @@
       "industry": "觀光餐旅",
       "curPrice": 33.7,
       "avgVolume": 349.3,
-      "instNet": 79.0,
+      "instNet": 82.0,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1709,7 +1674,7 @@
       "industry": "半導體業",
       "curPrice": 215.0,
       "avgVolume": 75.1,
-      "instNet": -49.8,
+      "instNet": -53.2,
       "chipScore": 2,
       "chipOk": true,
       "chipReasons": [
@@ -1739,47 +1704,12 @@
       "status": "fail"
     },
     {
-      "sid": "7827",
-      "sname": "漢康-KY",
-      "industry": "生技醫療業",
-      "curPrice": 95.6,
-      "avgVolume": 125.3,
-      "instNet": 105.0,
-      "chipScore": 2,
-      "chipOk": true,
-      "chipReasons": [
-        "法人淨買超 ✓",
-        "量縮回升 ✓",
-        "尚未收斂 ✗"
-      ],
-      "cheapScore": 1,
-      "cheapOk": false,
-      "cheapReasons": [
-        "距高點 49% ✓",
-        "距低點 +65% ✗",
-        "無 PER 資料 —"
-      ],
-      "high6m": 187.0,
-      "low3m": 58.0,
-      "dropPct": 48.9,
-      "risePct": 64.8,
-      "per": null,
-      "top10Pct": null,
-      "holderOk": false,
-      "ev": 43.82,
-      "rr": 6.37,
-      "target": 187.0,
-      "stop": 81.26,
-      "evPass": true,
-      "status": "fail"
-    },
-    {
       "sid": "6423",
       "sname": "億而得",
       "industry": "半導體業",
       "curPrice": 93.8,
       "avgVolume": 1211.1,
-      "instNet": 117.5,
+      "instNet": 114.5,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -1814,7 +1744,7 @@
       "industry": "生技醫療業",
       "curPrice": 86.0,
       "avgVolume": 125.7,
-      "instNet": 90.0,
+      "instNet": 84.0,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -1849,7 +1779,7 @@
       "industry": "其他電子業",
       "curPrice": 231.0,
       "avgVolume": 98.2,
-      "instNet": 103.7,
+      "instNet": 87.4,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -1884,7 +1814,7 @@
       "industry": "生技醫療業",
       "curPrice": 90.6,
       "avgVolume": 300.7,
-      "instNet": -66.8,
+      "instNet": -154.3,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -1919,7 +1849,7 @@
       "industry": "電子工業",
       "curPrice": 684.0,
       "avgVolume": 140.5,
-      "instNet": -166.0,
+      "instNet": -181.9,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -1954,7 +1884,7 @@
       "industry": "生技醫療業",
       "curPrice": 19.9,
       "avgVolume": 394.4,
-      "instNet": -45.1,
+      "instNet": -78.1,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -1989,7 +1919,7 @@
       "industry": "化學工業",
       "curPrice": 173.5,
       "avgVolume": 289.1,
-      "instNet": 246.8,
+      "instNet": 311.0,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2019,47 +1949,12 @@
       "status": "fail"
     },
     {
-      "sid": "6919",
-      "sname": "康霈*",
-      "industry": "生技醫療業",
-      "curPrice": 79.4,
-      "avgVolume": 7572.7,
-      "instNet": 600.4,
-      "chipScore": 1,
-      "chipOk": false,
-      "chipReasons": [
-        "法人淨買超 ✓",
-        "量能型態不符 ✗",
-        "尚未收斂 ✗"
-      ],
-      "cheapScore": 1,
-      "cheapOk": false,
-      "cheapReasons": [
-        "距高點 34% ✓",
-        "距低點 +45% ✗",
-        "PER 異常或虧損 —"
-      ],
-      "high6m": 120.0,
-      "low3m": 54.8,
-      "dropPct": 33.8,
-      "risePct": 44.9,
-      "per": null,
-      "top10Pct": null,
-      "holderOk": false,
-      "ev": 16.97,
-      "rr": 3.41,
-      "target": 120.0,
-      "stop": 67.49,
-      "evPass": true,
-      "status": "fail"
-    },
-    {
       "sid": "8272",
       "sname": "全景軟體",
       "industry": "資訊服務業",
       "curPrice": 269.5,
       "avgVolume": 1165.6,
-      "instNet": 871.1,
+      "instNet": 500.3,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2089,12 +1984,47 @@
       "status": "fail"
     },
     {
+      "sid": "7704",
+      "sname": "明遠精密",
+      "industry": "半導體業",
+      "curPrice": 60.9,
+      "avgVolume": 129.7,
+      "instNet": -19.1,
+      "chipScore": 1,
+      "chipOk": false,
+      "chipReasons": [
+        "法人未買超 ✗",
+        "量縮回升 ✓",
+        "尚未收斂 ✗"
+      ],
+      "cheapScore": 2,
+      "cheapOk": true,
+      "cheapReasons": [
+        "距高點 37% ✓",
+        "距低點 +22% ✗",
+        "PER 16.1 ✓"
+      ],
+      "high6m": 96.0,
+      "low3m": 49.8,
+      "dropPct": 36.6,
+      "risePct": 22.3,
+      "per": 16.11,
+      "top10Pct": null,
+      "holderOk": false,
+      "ev": 15.2,
+      "rr": 3.84,
+      "target": 96.0,
+      "stop": 51.77,
+      "evPass": true,
+      "status": "fail"
+    },
+    {
       "sid": "7712",
       "sname": "博盛半導體",
       "industry": "半導體業",
       "curPrice": 110.5,
       "avgVolume": 65.2,
-      "instNet": 71.5,
+      "instNet": 61.6,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2129,7 +2059,7 @@
       "industry": "生技醫療業",
       "curPrice": 22.9,
       "avgVolume": 392.4,
-      "instNet": -363.4,
+      "instNet": -516.8,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2164,7 +2094,7 @@
       "industry": "光電業",
       "curPrice": 610.0,
       "avgVolume": 600.8,
-      "instNet": -45.8,
+      "instNet": -120.4,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2199,7 +2129,7 @@
       "industry": "半導體業",
       "curPrice": 52.3,
       "avgVolume": 72.0,
-      "instNet": 39.9,
+      "instNet": 33.9,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2234,7 +2164,7 @@
       "industry": "綠能環保",
       "curPrice": 594.0,
       "avgVolume": 294.6,
-      "instNet": -159.7,
+      "instNet": -78.2,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2264,12 +2194,47 @@
       "status": "fail"
     },
     {
-      "sid": "7547",
-      "sname": "碩網",
+      "sid": "7721",
+      "sname": "微程式",
       "industry": "數位雲端",
-      "curPrice": 72.9,
-      "avgVolume": 1506.4,
-      "instNet": 11.5,
+      "curPrice": 58.5,
+      "avgVolume": 122.0,
+      "instNet": -11.4,
+      "chipScore": 1,
+      "chipOk": false,
+      "chipReasons": [
+        "法人未買超 ✗",
+        "量能型態不符 ✗",
+        "橫盤收斂 ✓"
+      ],
+      "cheapScore": 0,
+      "cheapOk": false,
+      "cheapReasons": [
+        "距高點僅 28% ✗",
+        "距低點 +46% ✗",
+        "PER 51.8 過高 ✗"
+      ],
+      "high6m": 81.1,
+      "low3m": 40.2,
+      "dropPct": 27.9,
+      "risePct": 45.5,
+      "per": 51.77,
+      "top10Pct": null,
+      "holderOk": false,
+      "ev": 8.48,
+      "rr": 2.58,
+      "target": 81.1,
+      "stop": 49.73,
+      "evPass": true,
+      "status": "fail"
+    },
+    {
+      "sid": "3135",
+      "sname": "凌航",
+      "industry": "半導體業",
+      "curPrice": 101.5,
+      "avgVolume": 719.5,
+      "instNet": 12.4,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2277,24 +2242,24 @@
         "量能型態不符 ✗",
         "尚未收斂 ✗"
       ],
-      "cheapScore": 1,
-      "cheapOk": false,
+      "cheapScore": 3,
+      "cheapOk": true,
       "cheapReasons": [
-        "距高點僅 11% ✗",
-        "距低點 +71% ✗",
-        "PER 25.3 ✓"
+        "距高點 51% ✓",
+        "距低點 +7% ✓",
+        "PER 3.2 ✓"
       ],
-      "high6m": 82.0,
-      "low3m": 42.65,
-      "dropPct": 11.1,
-      "risePct": 70.9,
-      "per": 25.31,
+      "high6m": 208.0,
+      "low3m": 94.6,
+      "dropPct": 51.2,
+      "risePct": 7.3,
+      "per": 3.24,
       "top10Pct": null,
       "holderOk": false,
-      "ev": 0.09,
-      "rr": 0.83,
-      "target": 82.0,
-      "stop": 61.97,
+      "ev": 51.72,
+      "rr": 6.99,
+      "target": 208.0,
+      "stop": 86.27,
       "evPass": true,
       "status": "fail"
     },
@@ -2304,7 +2269,7 @@
       "industry": "半導體業",
       "curPrice": 684.0,
       "avgVolume": 140.5,
-      "instNet": -166.0,
+      "instNet": -181.9,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2334,47 +2299,12 @@
       "status": "fail"
     },
     {
-      "sid": "7765",
-      "sname": "中華資安",
-      "industry": "數位雲端",
-      "curPrice": 854.0,
-      "avgVolume": 11166.1,
-      "instNet": 428.0,
-      "chipScore": 1,
-      "chipOk": false,
-      "chipReasons": [
-        "法人淨買超 ✓",
-        "量能型態不符 ✗",
-        "尚未收斂 ✗"
-      ],
-      "cheapScore": 0,
-      "cheapOk": false,
-      "cheapReasons": [
-        "距高點僅 0% ✗",
-        "距低點 +287% ✗",
-        "PER 73.0 過高 ✗"
-      ],
-      "high6m": 854.0,
-      "low3m": 220.5,
-      "dropPct": 0.0,
-      "risePct": 287.3,
-      "per": 73.05,
-      "top10Pct": null,
-      "holderOk": false,
-      "ev": -57.65,
-      "rr": 0.0,
-      "target": 854.0,
-      "stop": 725.9,
-      "evPass": false,
-      "status": "fail"
-    },
-    {
       "sid": "7610",
       "sname": "聯友金屬",
       "industry": "綠能環保",
       "curPrice": 773.0,
       "avgVolume": 792.8,
-      "instNet": -494.0,
+      "instNet": -519.7,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2404,47 +2334,12 @@
       "status": "fail"
     },
     {
-      "sid": "7788",
-      "sname": "松川精密",
-      "industry": "電子零組件業",
-      "curPrice": 183.0,
-      "avgVolume": 517.3,
-      "instNet": -8.7,
-      "chipScore": 1,
-      "chipOk": false,
-      "chipReasons": [
-        "法人未買超 ✗",
-        "量能型態不符 ✗",
-        "橫盤收斂 ✓"
-      ],
-      "cheapScore": 3,
-      "cheapOk": true,
-      "cheapReasons": [
-        "距高點 50% ✓",
-        "距低點 +16% ✓",
-        "PER 18.8 ✓"
-      ],
-      "high6m": 365.5,
-      "low3m": 158.0,
-      "dropPct": 49.9,
-      "risePct": 15.8,
-      "per": 18.79,
-      "top10Pct": null,
-      "holderOk": false,
-      "ev": 88.02,
-      "rr": 6.65,
-      "target": 365.5,
-      "stop": 155.55,
-      "evPass": true,
-      "status": "fail"
-    },
-    {
       "sid": "7769",
       "sname": "鴻勁",
       "industry": "半導體業",
       "curPrice": 2510.0,
       "avgVolume": 842.4,
-      "instNet": -741.3,
+      "instNet": -326.7,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2479,7 +2374,7 @@
       "industry": "資訊服務業",
       "curPrice": 103.0,
       "avgVolume": 7103.7,
-      "instNet": -196.7,
+      "instNet": -180.3,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2514,7 +2409,7 @@
       "industry": "數位雲端",
       "curPrice": 30.85,
       "avgVolume": 903.6,
-      "instNet": 135.2,
+      "instNet": 153.4,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2544,47 +2439,12 @@
       "status": "fail"
     },
     {
-      "sid": "7777",
-      "sname": "能率亞洲",
-      "industry": "其他",
-      "curPrice": 32.4,
-      "avgVolume": 5276.9,
-      "instNet": 0.9,
-      "chipScore": 1,
-      "chipOk": false,
-      "chipReasons": [
-        "法人淨買超 ✓",
-        "量能型態不符 ✗",
-        "尚未收斂 ✗"
-      ],
-      "cheapScore": 1,
-      "cheapOk": false,
-      "cheapReasons": [
-        "距高點 33% ✓",
-        "距低點 +60% ✗",
-        "PER 70.4 過高 ✗"
-      ],
-      "high6m": 48.5,
-      "low3m": 20.25,
-      "dropPct": 33.2,
-      "risePct": 60.0,
-      "per": 70.43,
-      "top10Pct": null,
-      "holderOk": false,
-      "ev": 6.67,
-      "rr": 3.31,
-      "target": 48.5,
-      "stop": 27.54,
-      "evPass": true,
-      "status": "fail"
-    },
-    {
       "sid": "6272",
       "sname": "驊陞",
       "industry": "電子零組件業",
       "curPrice": 23.65,
       "avgVolume": 210.3,
-      "instNet": 76.9,
+      "instNet": 13.8,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2619,7 +2479,7 @@
       "industry": "電子零組件業",
       "curPrice": 213.0,
       "avgVolume": 371.7,
-      "instNet": -205.2,
+      "instNet": -217.7,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2654,7 +2514,7 @@
       "industry": "其他電子業",
       "curPrice": 239.5,
       "avgVolume": 350.7,
-      "instNet": -684.9,
+      "instNet": -695.4,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2689,7 +2549,7 @@
       "industry": "電機機械",
       "curPrice": 82.0,
       "avgVolume": 700.1,
-      "instNet": -79.8,
+      "instNet": -185.1,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2724,7 +2584,7 @@
       "industry": "鋼鐵工業",
       "curPrice": 80.5,
       "avgVolume": 326.2,
-      "instNet": 158.6,
+      "instNet": 53.5,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2759,7 +2619,7 @@
       "industry": "生技醫療業",
       "curPrice": 111.0,
       "avgVolume": 126.5,
-      "instNet": -68.8,
+      "instNet": -113.7,
       "chipScore": 1,
       "chipOk": false,
       "chipReasons": [
@@ -2789,117 +2649,12 @@
       "status": "fail"
     },
     {
-      "sid": "4195",
-      "sname": "基米",
-      "industry": "生技醫療業",
-      "curPrice": 14.2,
-      "avgVolume": 140.9,
-      "instNet": -12.0,
-      "chipScore": 1,
-      "chipOk": false,
-      "chipReasons": [
-        "法人未買超 ✗",
-        "量縮回升 ✓",
-        "尚未收斂 ✗"
-      ],
-      "cheapScore": 0,
-      "cheapOk": false,
-      "cheapReasons": [
-        "距高點僅 24% ✗",
-        "距低點 +31% ✗",
-        "PER 異常或虧損 —"
-      ],
-      "high6m": 18.8,
-      "low3m": 10.8,
-      "dropPct": 24.5,
-      "risePct": 31.5,
-      "per": null,
-      "top10Pct": null,
-      "holderOk": false,
-      "ev": 1.57,
-      "rr": 2.16,
-      "target": 18.8,
-      "stop": 12.07,
-      "evPass": true,
-      "status": "fail"
-    },
-    {
-      "sid": "7803",
-      "sname": "雲象科技",
-      "industry": "生技醫療業",
-      "curPrice": 12.75,
-      "avgVolume": 256.4,
-      "instNet": 40.9,
-      "chipScore": 1,
-      "chipOk": false,
-      "chipReasons": [
-        "法人淨買超 ✓",
-        "量能型態不符 ✗",
-        "尚未收斂 ✗"
-      ],
-      "cheapScore": 1,
-      "cheapOk": false,
-      "cheapReasons": [
-        "距高點 48% ✓",
-        "距低點 +28% ✗",
-        "PER 異常或虧損 —"
-      ],
-      "high6m": 24.45,
-      "low3m": 10.0,
-      "dropPct": 47.9,
-      "risePct": 27.5,
-      "per": null,
-      "top10Pct": null,
-      "holderOk": false,
-      "ev": 5.58,
-      "rr": 6.13,
-      "target": 24.45,
-      "stop": 10.84,
-      "evPass": true,
-      "status": "fail"
-    },
-    {
-      "sid": "7819",
-      "sname": "精誠金融",
-      "industry": "資訊服務業",
-      "curPrice": 72.0,
-      "avgVolume": 1180.4,
-      "instNet": 217.3,
-      "chipScore": 1,
-      "chipOk": false,
-      "chipReasons": [
-        "法人淨買超 ✓",
-        "量能型態不符 ✗",
-        "尚未收斂 ✗"
-      ],
-      "cheapScore": 0,
-      "cheapOk": false,
-      "cheapReasons": [
-        "距高點僅 0% ✗",
-        "距低點 +151% ✗",
-        "PER 126.3 過高 ✗"
-      ],
-      "high6m": 72.0,
-      "low3m": 28.7,
-      "dropPct": 0.0,
-      "risePct": 150.9,
-      "per": 126.32,
-      "top10Pct": null,
-      "holderOk": false,
-      "ev": -4.86,
-      "rr": 0.0,
-      "target": 72.0,
-      "stop": 61.2,
-      "evPass": false,
-      "status": "fail"
-    },
-    {
       "sid": "6739",
       "sname": "竹陞科技",
       "industry": "其他電子業",
       "curPrice": 628.0,
       "avgVolume": 89.2,
-      "instNet": -24.0,
+      "instNet": -6.1,
       "chipScore": 0,
       "chipOk": false,
       "chipReasons": [
@@ -2929,12 +2684,47 @@
       "status": "fail"
     },
     {
+      "sid": "6919",
+      "sname": "康霈*",
+      "industry": "生技醫療業",
+      "curPrice": 79.4,
+      "avgVolume": 7572.7,
+      "instNet": -831.9,
+      "chipScore": 0,
+      "chipOk": false,
+      "chipReasons": [
+        "法人未買超 ✗",
+        "量能型態不符 ✗",
+        "尚未收斂 ✗"
+      ],
+      "cheapScore": 1,
+      "cheapOk": false,
+      "cheapReasons": [
+        "距高點 34% ✓",
+        "距低點 +45% ✗",
+        "PER 異常或虧損 —"
+      ],
+      "high6m": 120.0,
+      "low3m": 54.8,
+      "dropPct": 33.8,
+      "risePct": 44.9,
+      "per": null,
+      "top10Pct": null,
+      "holderOk": false,
+      "ev": 16.97,
+      "rr": 3.41,
+      "target": 120.0,
+      "stop": 67.49,
+      "evPass": true,
+      "status": "fail"
+    },
+    {
       "sid": "7734",
       "sname": "印能科技",
       "industry": "半導體業",
       "curPrice": 1520.0,
       "avgVolume": 224.1,
-      "instNet": -106.8,
+      "instNet": -84.7,
       "chipScore": 0,
       "chipOk": false,
       "chipReasons": [
@@ -2969,7 +2759,7 @@
       "industry": "電腦及週邊設備業",
       "curPrice": 513.0,
       "avgVolume": 233.1,
-      "instNet": -136.0,
+      "instNet": -155.0,
       "chipScore": 0,
       "chipOk": false,
       "chipReasons": [
@@ -2999,12 +2789,12 @@
       "status": "fail"
     },
     {
-      "sid": "3135",
-      "sname": "凌航",
-      "industry": "半導體業",
-      "curPrice": 101.5,
-      "avgVolume": 719.5,
-      "instNet": -94.0,
+      "sid": "7547",
+      "sname": "碩網",
+      "industry": "數位雲端",
+      "curPrice": 72.9,
+      "avgVolume": 1506.4,
+      "instNet": -13.8,
       "chipScore": 0,
       "chipOk": false,
       "chipReasons": [
@@ -3012,25 +2802,60 @@
         "量能型態不符 ✗",
         "尚未收斂 ✗"
       ],
-      "cheapScore": 3,
-      "cheapOk": true,
+      "cheapScore": 1,
+      "cheapOk": false,
       "cheapReasons": [
-        "距高點 51% ✓",
-        "距低點 +7% ✓",
-        "PER 3.2 ✓"
+        "距高點僅 11% ✗",
+        "距低點 +71% ✗",
+        "PER 25.3 ✓"
       ],
-      "high6m": 208.0,
-      "low3m": 94.6,
-      "dropPct": 51.2,
-      "risePct": 7.3,
-      "per": 3.24,
+      "high6m": 82.0,
+      "low3m": 42.65,
+      "dropPct": 11.1,
+      "risePct": 70.9,
+      "per": 25.31,
       "top10Pct": null,
       "holderOk": false,
-      "ev": 51.72,
-      "rr": 6.99,
-      "target": 208.0,
-      "stop": 86.27,
+      "ev": 0.09,
+      "rr": 0.83,
+      "target": 82.0,
+      "stop": 61.97,
       "evPass": true,
+      "status": "fail"
+    },
+    {
+      "sid": "7765",
+      "sname": "中華資安",
+      "industry": "數位雲端",
+      "curPrice": 854.0,
+      "avgVolume": 11166.1,
+      "instNet": -202.5,
+      "chipScore": 0,
+      "chipOk": false,
+      "chipReasons": [
+        "法人未買超 ✗",
+        "量能型態不符 ✗",
+        "尚未收斂 ✗"
+      ],
+      "cheapScore": 0,
+      "cheapOk": false,
+      "cheapReasons": [
+        "距高點僅 0% ✗",
+        "距低點 +287% ✗",
+        "PER 73.0 過高 ✗"
+      ],
+      "high6m": 854.0,
+      "low3m": 220.5,
+      "dropPct": 0.0,
+      "risePct": 287.3,
+      "per": 73.05,
+      "top10Pct": null,
+      "holderOk": false,
+      "ev": -57.65,
+      "rr": 0.0,
+      "target": 854.0,
+      "stop": 725.9,
+      "evPass": false,
       "status": "fail"
     },
     {
@@ -3039,7 +2864,7 @@
       "industry": "電機機械",
       "curPrice": 1660.0,
       "avgVolume": 1772.5,
-      "instNet": -541.9,
+      "instNet": -471.6,
       "chipScore": 0,
       "chipOk": false,
       "chipReasons": [
@@ -3074,7 +2899,7 @@
       "industry": "其他電子業",
       "curPrice": 240.5,
       "avgVolume": 723.0,
-      "instNet": -252.2,
+      "instNet": -316.0,
       "chipScore": 0,
       "chipOk": false,
       "chipReasons": [
@@ -3109,7 +2934,7 @@
       "industry": "半導體業",
       "curPrice": 151.5,
       "avgVolume": 59.3,
-      "instNet": -39.8,
+      "instNet": -46.6,
       "chipScore": 0,
       "chipOk": false,
       "chipReasons": [
@@ -3139,12 +2964,47 @@
       "status": "fail"
     },
     {
+      "sid": "7777",
+      "sname": "能率亞洲",
+      "industry": "其他",
+      "curPrice": 32.4,
+      "avgVolume": 5276.9,
+      "instNet": -136.8,
+      "chipScore": 0,
+      "chipOk": false,
+      "chipReasons": [
+        "法人未買超 ✗",
+        "量能型態不符 ✗",
+        "尚未收斂 ✗"
+      ],
+      "cheapScore": 1,
+      "cheapOk": false,
+      "cheapReasons": [
+        "距高點 33% ✓",
+        "距低點 +60% ✗",
+        "PER 70.4 過高 ✗"
+      ],
+      "high6m": 48.5,
+      "low3m": 20.25,
+      "dropPct": 33.2,
+      "risePct": 60.0,
+      "per": 70.43,
+      "top10Pct": null,
+      "holderOk": false,
+      "ev": 6.67,
+      "rr": 3.31,
+      "target": 48.5,
+      "stop": 27.54,
+      "evPass": true,
+      "status": "fail"
+    },
+    {
       "sid": "7805",
       "sname": "威聯通",
       "industry": "數位雲端",
       "curPrice": 513.0,
       "avgVolume": 233.1,
-      "instNet": -136.0,
+      "instNet": -155.0,
       "chipScore": 0,
       "chipOk": false,
       "chipReasons": [
@@ -3179,7 +3039,7 @@
       "industry": "生技醫療業",
       "curPrice": 76.9,
       "avgVolume": 2349.1,
-      "instNet": -3127.7,
+      "instNet": -3586.3,
       "chipScore": 0,
       "chipOk": false,
       "chipReasons": [
@@ -3214,7 +3074,7 @@
       "industry": "半導體業",
       "curPrice": 1160.0,
       "avgVolume": 94.4,
-      "instNet": -7.6,
+      "instNet": -25.0,
       "chipScore": 0,
       "chipOk": false,
       "chipReasons": [
@@ -3249,7 +3109,7 @@
       "industry": "生技醫療業",
       "curPrice": 19.0,
       "avgVolume": 562.8,
-      "instNet": -111.2,
+      "instNet": -118.2,
       "chipScore": 0,
       "chipOk": false,
       "chipReasons": [
